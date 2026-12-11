@@ -9,7 +9,7 @@ mixin = "0.15.4+"
 jmh = "1.37"
 jmh-gradle = "0.7.3"
 
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 clikt = "5.2.1"
 jte = "3.2.5"
 jsoup = "1.24.1"
